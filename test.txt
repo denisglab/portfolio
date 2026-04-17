@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Denis-Gabriel Labonté</title>
+
+  <!-- Police style AAA -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* ---------- RESET ---------- */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    /* ---------- GLOBAL ---------- */
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #000;
+      color: #eee;
+      line-height: 1.7;
+    }
+
+    /* ---------- HEADER RED DEAD ---------- */
+    header {
+      height: 90vh;
+      background: url("images/banner.jpg") center/cover no-repeat;
+      position: relative;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0) 40%, #000 100%);
+    }
+
+    .logo {
+      font-size: 2.2em;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #e8c27d;
+      z-index: 2;
+    }
+
+    nav {
+      text-align: right;
+      z-index: 2;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+    nav a:hover { color: #c49b5b; }
+
+    .header-title {
+      margin-bottom: 60px;
+      z-index: 2;
+    }
+    .header-title h1 {
+      font-size: 3.8em;
+      text-transform: uppercase;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow: 0 0 15px #000;
+    }
+
+    .header-title h2 {
+      font-size: 1.5em;
+      font-weight: 300;
+      opacity: 0.9;
+      margin-top: 10px;
+      color: #e8c27d;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 100px 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.6em;
+      text-transform: uppercase;
+      font-weight: 900;
+      margin-bottom: 15px;
+    }
+
+    .separator {
+      width: 80px;
+      height: 4px;
+      background: #a80b0b;
+      margin-bottom: 40px;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about p {
+      font-size: 1.2em;
+      opacity: 0.9;
+      max-width: 850px;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #a80b0b;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+    a.button:hover { background: #e8c27d; color: #000; }
+
+    /* ---------- COMPÉTENCES ---------- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .skill-box {
+      background: #111;
+      border-left: 4px solid #a80b0b;
+      padding: 25px;
+      font-size: 1.2em;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      background: #1c1c1c;
+      transform: translateX(5px);
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+    }
+
+    .project-card {
+      position: relative;
+      height: 260px;
+      overflow: hidden;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .project-card:hover img {
+      transform: scale(1.1);
+      filter: brightness(0.6);
+    }
+
+    .project-card-title {
+      position: absolute;
+      left: 20px;
+      bottom: 20px;
+      font-size: 1.4em;
+      font-weight: 700;
+      text-shadow: 0 0 10px #000;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact ul {
+      list-style: none;
+      margin-top: 25px;
+    }
+
+    .contact li {
+      margin: 10px 0;
+      font-size: 1.2em;
+    }
+
+    .contact a {
+      color: #c49b5b;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .contact a:hover { color: #fff; }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #222;
+      color: #555;
+      margin-top: 60px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- ---------- HEADER ---------- -->
+  <header>
+    <div class="logo">DGL</div>
+
+    <nav>
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-title">
+      <h1>Denis-Gabriel Labonté</h1>
+      <h2>Level Design • Design Narratif • Game Design • Sound Design</h2>
+    </div>
+  </header>
+
+  <!-- ---------- ABOUT ---------- -->
+  <section id="about" class="about">
+    <h2>À propos</h2>
+    <div class="separator"></div>
+
+    <p>
+      Je suis un créateur d’expériences vidéoludiques spécialisé en
+      <strong>level design</strong>, <strong>design narratif</strong>,
+      <strong>sound design</strong> et <strong>game design</strong>.
+      Inspiré par Rockstar Games, je conçois des mondes immersifs
+      au ton cinématique et narratif fort.
+    </p>
+
+    <a href="CV_Denis_Gabriel_Labonte.pdf" class="button" target="_blank">Télécharger mon CV</a>
+  </section>
+
+  <!-- ---------- SKILLS ---------- -->
+  <section id="skills">
+    <h2>Compétences</h2>
+    <div class="separator"></div>
+
+    <div class="skills-grid">
+      <div class="skill-box">Level Design</div>
+      <div class="skill-box">Design Narratif</div>
+      <div class="skill-box">Sound Design</div>
+      <div class="skill-box">Game Design</div>
+      <div class="skill-box">Unreal Engine</div>
+      <div class="skill-box">Unity</div>
+      <div class="skill-box">Blender</div>
+      <div class="skill-box">Écriture interactive</div>
+    </div>
+  </section>
+
+  <!-- ---------- PROJECTS ---------- -->
+  <section id="projects">
+    <h2>Projets</h2>
+    <div class="separator"></div>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <img src="images/projet1.jpg" alt="GUN">
+        <div class="project-card-title">GUN – Shooter Western</div>
+      </div>
+
+      <div class="project-card">
+        <img src="images/projet2.jpg" alt="Echoes of the Temple">
+        <div class="project-card-title">Echoes of the Temple – Puzzle FPS</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <div class="separator"></div>
+
+    <ul>
+      <li>Email : <a href="mailto:labontedenis3@gmail.com">labontedenis3@gmail.com</a></li>
+      <li>LinkedIn : <a href="https://linkedin.com/in/denis-gabriel-labonté-a1bab5345" target="_blank">LinkedIn</a></li>
+      <li>Itch.io : <a href="https://denis-gabriel-labonte.itch.io" target="_blank">Itch.io</a></li>
+      <li>Indeed : <a href="https://profile.indeed.com" target="_blank">Indeed</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    © 2025 Denis-Gabriel Labonté — Portfolio Jeu Vidéo Western AAA.
+  </footer>
+
+</body>
+</html>
